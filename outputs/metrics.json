@@ -1,0 +1,88 @@
+{
+  "n_samples": 178,
+  "n_train": 133,
+  "n_test": 45,
+  "test_class_counts": {
+    "class_0": 15,
+    "class_1": 18,
+    "class_2": 12
+  },
+  "models": {
+    "logistic_regression": {
+      "cv_macro_f1_mean": 0.9777443609022557,
+      "cv_macro_f1_std": 0.01820480715840188,
+      "cv_accuracy_mean": 0.9774928774928775,
+      "holdout_accuracy": 1.0,
+      "holdout_balanced_accuracy": 1.0,
+      "holdout_macro_f1": 1.0,
+      "holdout_log_loss": 0.06707141252563345
+    },
+    "svm_rbf": {
+      "cv_macro_f1_mean": 0.9923809523809524,
+      "cv_macro_f1_std": 0.015238095238095231,
+      "cv_accuracy_mean": 0.9925925925925926,
+      "holdout_accuracy": 0.9777777777777777,
+      "holdout_balanced_accuracy": 0.9722222222222222,
+      "holdout_macro_f1": 0.9764982373678026,
+      "holdout_log_loss": 0.07956567910198359
+    },
+    "random_forest": {
+      "cv_macro_f1_mean": 0.9853801169590642,
+      "cv_macro_f1_std": 0.029239766081871333,
+      "cv_accuracy_mean": 0.9851851851851852,
+      "holdout_accuracy": 1.0,
+      "holdout_balanced_accuracy": 1.0,
+      "holdout_macro_f1": 1.0,
+      "holdout_log_loss": 0.12839144972655347
+    },
+    "gradient_boosting": {
+      "cv_macro_f1_mean": 0.9505754985754986,
+      "cv_macro_f1_std": 0.04260411720329452,
+      "cv_accuracy_mean": 0.9475783475783477,
+      "holdout_accuracy": 0.9777777777777777,
+      "holdout_balanced_accuracy": 0.9814814814814815,
+      "holdout_macro_f1": 0.9797235023041475,
+      "holdout_log_loss": 0.14247176248234114
+    }
+  },
+  "best_by_cv_macro_f1": "svm_rbf",
+  "best_model_confusion_matrix": {
+    "labels": [
+      "class_0",
+      "class_1",
+      "class_2"
+    ],
+    "matrix": [
+      [
+        15,
+        0,
+        0
+      ],
+      [
+        0,
+        18,
+        0
+      ],
+      [
+        0,
+        1,
+        11
+      ]
+    ]
+  },
+  "best_model_permutation_importance": {
+    "flavanoids": 0.06134684596937747,
+    "proline": 0.051403578593438616,
+    "od280/od315_of_diluted_wines": 0.034939837695302116,
+    "alcohol": 0.03227860358648952,
+    "hue": 0.028503390356937313,
+    "ash": 0.021880589243289488,
+    "color_intensity": 0.01242658642227899,
+    "proanthocyanins": 0.012225966459376097,
+    "total_phenols": 0.008520794561984513,
+    "alcalinity_of_ash": 0.006184792610658613,
+    "nonflavanoid_phenols": 0.005007275878419232,
+    "malic_acid": 3.661852288856515e-05,
+    "magnesium": 0.0
+  }
+}
